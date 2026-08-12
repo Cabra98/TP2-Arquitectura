@@ -176,7 +176,7 @@ Para evitarlo, el módulo espera un número determinado de ciclos de reloj antes
 
 ## 🧠 ALU
 
-La ALU utilizada es la misma implementada en el [Trabajo Práctico 1](#), reutilizando su diseño parametrizable. Se ajustaron los códigos de operación para simplificar la decodificación en esta etapa:
+La ALU utilizada es la misma implementada en el Trabajo Práctico 1, reutilizando su diseño parametrizable. Se ajustaron los códigos de operación para simplificar la decodificación en esta etapa:
 
 | Operación | Código (8 bits) |
 |-----------|------------------|
